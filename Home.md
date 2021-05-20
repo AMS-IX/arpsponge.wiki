@@ -8,9 +8,9 @@ Right now, we sweep for all addresses that we haven't heard from in a while. For
 
 ## Feature: add possibility to mark IP addresses as "static ALIVE", "static DEAD", or "IGNORE"
 
- * static ALIVE: don't ever sponge this, do update MAC address if packets come in with that source IP. Do query in sweeps, if alive sweeping is enabled.
- * static DEAD: don't ever release this address, even if another device starts using this IP.
- * IGNORE: don't sponge, query, or answer for this address; pretend it doesn't exist.
+ * [x] static ALIVE: don't ever sponge this, do update MAC address if packets come in with that source IP. Do query in sweeps, if alive sweeping is enabled.
+ * [x] static DEAD: don't ever release this address, even if another device starts using this IP.
+ * [ ] IGNORE: don't sponge, query, or answer for this address; pretend it doesn't exist.
 
 ## Feature: use configuration (YAML) files, instead of shell files & complicated init scripts.
 
